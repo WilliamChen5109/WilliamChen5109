@@ -1,16 +1,10 @@
-<p align="center">
-  <img src="./assets/rei-lemon.png" width="230" alt="凌波丽吃柠檬">
-</p>
+# Hi，我是陈昆 <img src="./assets/rei-wave.png" width="66" align="absmiddle" alt="凌波丽招手">
 
-<p align="center">
-  <a href="https://no4z.cn/"><strong>个人博客</strong></a>　·　
-  <a href="https://no4z.cn/about/">关于我</a>　·　
-  <a href="https://no4z.cn/archives/">技术笔记</a>
-</p>
+我是西南石油大学计算机科学与技术专业的本科生，也是学院超算与并行计算团队的一员。
 
-我是**陈昆**，西南石油大学计算机科学与技术专业本科生，也是学院超算与并行计算团队的一员。
+我关注**高性能计算、并行编程和 AI 推理优化**。从黑洞演化模拟到推理算子，我喜欢弄清楚程序花了多少时间做计算，又花了多少时间搬数据、等通信。平时用 C/C++ 和 Fortran 写程序，用 OpenMP、MPI 做并行计算，也用 CUDA 和 ROCm 优化算子。
 
-我做科学计算和 AI 推理优化。平时用 C/C++ 和 Fortran 写程序，用 OpenMP、MPI 做并行计算，也用 CUDA 和 ROCm 优化算子。我喜欢把性能瓶颈和调试过程记在[博客](https://no4z.cn/)里。
+[**个人博客**](https://no4z.cn/)　·　[关于我](https://no4z.cn/about/)　·　[技术笔记](https://no4z.cn/archives/)
 
 ## <img src="./assets/trophy.svg" width="30" align="absmiddle" alt=""> 代表经历
 
